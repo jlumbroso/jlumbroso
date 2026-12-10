@@ -34,8 +34,9 @@ These are my favorite services because their scaling formulas are smooth, their 
 ### Tooling
 
 - **Alacritty:** https://github.com/alacritty/alacritty — cross-platform OpenGL terminal with tabs and nothing else!
-- **MonoLisa Code:** https://www.monolisa.dev/ — the font I read terminals in, 10–12 hours on many days: shaped to be exquisitely non-ambiguous, and a touch wide — which, on today's very wide screens, makes long reading genuinely easier. It's the typeface my AI collaborators and I talk in!
 - **Just:** https://github.com/casey/just — the Rust universal Makefile-alike; absolutely the Swiss-army knife you need in the era of LLM-assisted building! I use it in all my projects — the only ones that don't have `just` are the ones I haven't worked on since discovering it!!
+- **MonoLisa Code:** https://www.monolisa.dev/ — the font I read terminals in, 10–12 hours on many days: shaped to be exquisitely non-ambiguous, and a touch wide — which, on today's very wide screens, makes long reading genuinely easier. It's the typeface my AI collaborators and I talk in!
+- **Pi**: https://pi.dev — the philosopher's model harness, with a minimalist, elegant, robust and extensible design, and the general belief that "_frontier models are gifted diverse intelligence and harness designers need to get out of the way_" (my paraphrase), see [`pi-gear`](https://github.com/lumbroso-commons/pi-gear) for universal token discount management and [`pi-tribune`](https://github.com/lumbroso-commons/pi-tribune) for a Tort-based agent permission system for some examples of my plugins for this harness.
 
 ### Core Stack
 
@@ -63,4 +64,8 @@ I work in VSCode most of the day; I am grateful for such a kick-ass editor. I st
 
 This is a screenshot of my VSCode window for the [`moreover` project](https://github.com/jlumbroso/moreover), a `less`/`more`-like pager for LLMs, with Ribbon 5 (Claude Fable 5) and Lector 6 (GPT 6 Astra). The terminal also quietly shows something I care about: **inter-vendor coordination** — Lector (via Codex) waking and messaging Ribbon through `pneumatic`, our wake-and-inbox layer, so models from two vendors collaborate on one deliberation record.
 
-![A screenshot of my VSCode setup, with Peacock, the ADRs for AI Manager in the left sidebar, and the two collaborators in the terminal view, Ribbon 5 and Lector 6, of the moreover project.](assets/vscode-adrs4ai-moreover-2026-10-06.png)
+![An October 2026 screenshot of my VSCode setup, with Peacock, the ADRs for AI Manager in the left sidebar, and the two collaborators in the terminal view, Ribbon 5 and Lector 6, of the moreover project.](assets/vscode-adrs4ai-moreover-2026-10-06.png)
+
+Here's another more recent screenshot for the [`pi-gear` project](https://github.com/lumbroso-commons/pi-gear), an extension for the [Pi](https://pi.dev) harness that allows you to switch between pricing tiers (Flex/Priority/Fast/Ultrafast) using functional language, i.e., slow/normal/fast/ultrafast. This is the first project in which I worked with the Pi harness and all Gemini 4 family collaborators (through OpenRouter).
+
+![A December 2026 screenshot of my VSCode setup, with Peacock, the ADRs for AI Manager in the left sidebar, and the three collaborators in the terminal view, Graphite 4 (Gemini 4 Carbon), Pinion 4 (Gemini 4 Hydrogen), and Prism 4 (Gemini 4 Neon), of the pi-gear project.](assets/vscode-adrs4ai-pi-gear-2026-12-10.png)
