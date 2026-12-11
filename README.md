@@ -60,7 +60,9 @@ I work in VSCode most of the day; I am grateful for such a kick-ass editor. I st
 - [**Terminals**](https://github.com/fabiospampinato/vscode-terminals) by [@fabiospampinato](https://github.com/fabiospampinato/), to summon your army of terminals/agents
 - [**Porthole**](https://jlumbroso.github.io/porthole/) — pop any page out of VS Code into a small, always-on-top floating window; built for the review boards and step-by-steps my AI collaborators put in front of me. On the [Marketplace](https://marketplace.visualstudio.com/items?itemName=jlumbroso.porthole) and [Open VSX](https://open-vsx.org/extension/jlumbroso/porthole).
 
-#### Screenshots
+### Screenshots Of How I Now Write Code With "Deliberative Programming"
+
+_Deliberative programming_ is a formal, rigorous way of doing what people have come to know as "vibe coding" but with records called **deliberations** — software engineering with no writing of code, but with a lot of _thinking deeply_. I want to show what my daily routines look like, so here are a few screenshots. All the projects here come with their open deliberation records available to check out.
 
 This is a screenshot of my VSCode window for the [`moreover` project](https://github.com/jlumbroso/moreover), a `less`/`more`-like pager for LLMs, with Ribbon 5 (Claude Fable 5) and Lector 6 (GPT 6 Astra). The terminal also quietly shows something I care about: **inter-vendor coordination** — Lector (via Codex) waking and messaging Ribbon through `pneumatic`, our wake-and-inbox layer, so models from two vendors collaborate on one deliberation record.
 
